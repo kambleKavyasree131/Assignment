@@ -21,6 +21,7 @@
         {
           "target": "AccountManagement",
           "exclusions": [
+            "AddAccountViewController.swift",
             "Info.plist",
           ],
         },
