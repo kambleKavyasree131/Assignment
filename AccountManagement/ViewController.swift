@@ -25,7 +25,7 @@ class ViewController: UIViewController {
         
         // Heading
         let heading = UILabel()
-        heading.text = "My Accounts"
+        heading.text = "Accounts"
         heading.font = .systemFont(ofSize: 28, weight: .bold)
         heading.frame = CGRect(x: 20, y: 100, width: 250, height: 50)
         view.addSubview(heading)
@@ -55,7 +55,7 @@ class ViewController: UIViewController {
         view.addSubview(deleteButton)
         // edit button
         let editButton = UIButton(type: .system)
-        editButton.setTitle("Edit", for: .normal)
+        editButton.setTitle("Update", for: .normal)
         editButton.backgroundColor = .systemOrange
         editButton.setTitleColor(.white, for: .normal)
         editButton.titleLabel?.font = .systemFont(ofSize: 16,weight: .bold)
